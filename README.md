@@ -1,6 +1,6 @@
 # AWS Snowflake metadata-driven ELT — S3 → Lambda → SNS + Snowflake load
 
-Terraform + Lambda that wire the **S3 → Lambda → SNS** pattern from the ITAX
+Terraform + Lambda that wire the **S3 → Lambda → SNS** pattern from the 
 Sandbox diagram into the
 [snowflake-metadata-driven-elt](https://github.com/Ganasai-Palakurthi/snowflake-metadata-driven-elt)
 framework. A file landing in a bucket triggers a Lambda that loads it into the
