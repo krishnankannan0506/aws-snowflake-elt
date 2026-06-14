@@ -52,7 +52,7 @@ is unreachable it falls back to deriving the dataset from the path (`bronze/cust
 
 ## Prerequisites
 
-- An AWS account (the "ITAX Sandbox") and AWS credentials with permission to create S3/Lambda/SNS/IAM.
+- An AWS account and AWS credentials with permission to create S3/Lambda/SNS/IAM.
 - A Snowflake account with the upstream framework deployed per environment (schemas, Bronze/Silver
   tables, `LOAD_CONFIG`, `COLUMN_MAPPING`, `SP_LOAD_PIPELINE`). Database names: `SALES_DWH_DEV/QA/PROD`.
 - A Snowflake service user with **key-pair (JWT)** auth. Store the PEM private key in AWS Secrets
