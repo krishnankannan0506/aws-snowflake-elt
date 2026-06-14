@@ -1,4 +1,4 @@
-# ITAX Snowflake metadata-driven ELT — S3 → Lambda → SNS + Snowflake load
+# AWS Snowflake metadata-driven ELT — S3 → Lambda → SNS + Snowflake load
 
 Terraform + Lambda that wire the **S3 → Lambda → SNS** pattern from the ITAX
 Sandbox diagram into the
