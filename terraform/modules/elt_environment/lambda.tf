@@ -28,6 +28,7 @@ resource "aws_lambda_function" "ingest" {
       SNOWFLAKE_DATABASE      = var.snowflake_database
       SNOWFLAKE_SECRET_ID     = var.snowflake_secret_arn
       SNOWFLAKE_CONTROL_SCHEMA = "CONTROL"
+      SNOWFLAKE_BRONZE_STAGE   = var.snowflake_bronze_stage
     }
   }
 

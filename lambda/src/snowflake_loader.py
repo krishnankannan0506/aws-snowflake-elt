@@ -155,6 +155,9 @@ def ingest(object_key: str) -> dict:
         if not mapping:
             return {"status": "SKIPPED", "reason": "no mapping", "key": object_key}
 
+        if cfg.SNOWFLAKE_BRONZE_STAGE:
+            mapping["stage_name"] = cfg.SNOWFLAKE_BRONZE_STAGE
+
         bronze_rows = copy_into_bronze(cur, mapping, object_key)
         pipeline_result = run_pipeline(cur, mapping["pipeline_name"])
 

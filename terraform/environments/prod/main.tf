@@ -12,7 +12,7 @@ provider "aws" {
   region = var.aws_region
   default_tags {
     tags = {
-      Account = "ITAX-Sandbox"
+      Account = "aws-snowflake-elt"
     }
   }
 }
@@ -30,13 +30,14 @@ module "elt" {
   snowflake_user       = var.snowflake_user
   snowflake_role       = var.snowflake_role
   snowflake_warehouse  = var.snowflake_warehouse
-  snowflake_database   = "ELT_DEMO"
+  snowflake_database   = "ELT_DEMO_PROD"
   snowflake_secret_arn = var.snowflake_secret_arn
 
   snowflake_storage_aws_iam_user_arn = var.snowflake_storage_aws_iam_user_arn
   snowflake_storage_external_id      = var.snowflake_storage_external_id
 
   notification_email = var.notification_email
+  snowflake_bronze_stage = "CONTROL.PROD_BRONZE_STAGE"
 }
 
 output "bucket_name"                { value = module.elt.bucket_name }

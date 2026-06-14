@@ -92,3 +92,9 @@ variable "notification_email" {
   type    = string
   default = ""
 }
+
+variable "snowflake_bronze_stage" {
+  description = "Per-environment Snowflake stage name"
+  type        = string
+  default     = "CONTROL.BRONZE_STAGE"
+}
